@@ -1,0 +1,2 @@
+Welcome to the pyplis wiki!
+In this fork of the original code by jgliss, pyplis (plume imaging software) will get extended to handle image inputs in form of *.fits files contain several hundred images each and to incooperate basic computer vision algorithms. With these extentions data from the Comtessa project should get analysed to enable a 3D construction of the plume.
